@@ -58,7 +58,7 @@ Each participant develops their own part of the project and maintains a separate
 **GitHub:** https://github.com/TenGo19197/EcoWise-EcoQuiz
 
 ## Final Group Repository
-https://github.com/TenGo19197/EcoWise-Final
+
 The final group repository combines the completed pages. Individual repositories retain the members' earlier development histories; uploading files to the group repository does not transfer those earlier commits.
 
 ## Testing
@@ -68,4 +68,3 @@ The testing included:
 - Correct loading of images and CSS.
 - Recycling search and filtering functionality.
 - Food Waste checklist and reset function
-
