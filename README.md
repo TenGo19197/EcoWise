@@ -9,7 +9,7 @@ The project focuses on **UN Sustainable Development Goal 12 (SDG 12): "Responsib
 | --- | --- | --- |
 | [Home](https://tengo19197.github.io/EcoWise-Final/index.html) | Introduces the EcoWise project and SDG 12; provides access to all sections of the site. | Artem Makarets |
 | [Recycling and Reuse](https://tengo19197.github.io/EcoWise-Final/recycle-and-reuse.html) | Explains waste sorting guidelines. Includes an interactive tool for finding disposal methods for various items, ideas for repurposing and repairing objects (with filters), and an accordion-style section covering common recycling mistakes. | Dorcas Salisu |
-| [Food Waste](https://tengo19197.github.io/EcoWise-Final/food-waste.html) | Includes tips on reducing food waste, an interactive checklist with a progress indicator and a reset button, as well as a commitment form with data validation. | Aye Thein Thein Moe (Clover) |
+| [Food Waste](https://tengo19197.github.io/EcoWise-Final/food-waste.html) | Includes tips on reducing food waste, an interactive checklist with a progress indicator and a reset button, as well as a commitment form with data validation. | Aye Thein Thein Moe |
 | [Environmental Quiz](https://tengo19197.github.io/EcoWise-Final/ecoquiz.html) | An interactive quiz focused on sustainable development: it features 10 questions, 5 of which are randomly selected for each game (with no repeats). It provides instant feedback, displays the score, and offers the option to retake the quiz. | Tengiz Sichinava |
 
 ## Technologies Used
