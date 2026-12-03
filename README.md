@@ -27,12 +27,14 @@ Each participant develops their own part of the project and maintains a separate
 - Development of the website's home page. - Creation of introductory texts about EcoWise and SDG 12 (Sustainable Development Goal 12).
 - Configuration of site-wide navigation.
 - Development of the layout and visual elements for the homepage.
-- **GitHub:** https://github.com/Artemiscool7777/Ecowise
+
+**GitHub:** https://github.com/Artemiscool7777/Ecowise
 
 ### Dorcas Salisu — Recycling and Reuse
 - Development of pages dedicated to recycling and reuse.
 - Creation of informational materials on waste sorting.
 - Implementation of an interactive tool to help users learn how to properly dispose of various items. — Addition of a feature to search for ideas on how to reuse and repair items. — Inclusion of a list of common recycling mistakes, presented using an "accordion" (collapsible section) format.
+
 **GitHub:** https://github.com/dorcassalisu-ux/ecowise-dorcas
 
 ### Aye Thein Thein Moe (Clover) — Food Waste
@@ -42,6 +44,7 @@ Each participant develops their own part of the project and maintains a separate
 - Addition of a progress indicator and a data reset function.
 - Creation of a pledge form ("Food Waste Reduction Pledge") with JavaScript-based validation.
 - Testing of the page’s responsive design and accessibility.
+
 **GitHub:** https://github.com/aclover11024-cyber/EcoWise-Food-Waste
 
 ### Tenhiz Sichinava — Environmental Quiz
@@ -51,6 +54,7 @@ Each participant develops their own part of the project and maintains a separate
 - Implement an automatic scoring feature.
 - Add a display for progress and results. — Implement a "Retry" function.
 - Develop a responsive interface using Bootstrap and CSS.
+
 **GitHub:** https://github.com/TenGo19197/EcoWise-EcoQuiz
 
 ## Final Group Repository
