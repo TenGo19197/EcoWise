@@ -1,4 +1,4 @@
-# EcoWise — SDG 12: Responsible Consumption and Production
+# EcoWise-SDG 12: Responsible Consumption and Production
 
 **EcoWise** is an educational website developed in 2026 as part of a group project for the **"Web Design and Development"** module at the **National College of Ireland (NCI)**.
 The project focuses on **UN Sustainable Development Goal 12 (SDG 12): "Responsible Consumption and Production."** Its goal is to help users understand waste recycling, reduce food waste, learn how to repurpose everyday items, and test their knowledge regarding a sustainable lifestyle.
